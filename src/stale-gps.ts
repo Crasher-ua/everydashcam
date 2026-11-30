@@ -1,12 +1,17 @@
 import type { GpsRecord, VendorFile } from "./parsers/types.js";
 import type { VideoCandidate } from "./trips.js";
+import { withoutSpoofedRecords } from "./gps-spoof.js";
 
 const MIN_RECORDINGS = 3;
 const CLOCK_TOLERANCE_SEC = 3;
 
-/** A session verdict, separate from parser-owned records and their cache. */
-export function usableCandidateRecords(candidate: Pick<VideoCandidate, "records" | "hasStaleGps">): GpsRecord[] {
-    return candidate.hasStaleGps ? candidate.records.filter((record) => record.externalTrack) : candidate.records;
+/** Session verdicts, separate from parser-owned records and their cache: stale
+ *  GPS keeps only an attached track, a spoofed clock loses its spoofed fixes. */
+export function usableCandidateRecords(
+    candidate: Pick<VideoCandidate, "records" | "hasStaleGps" | "gpsSpoof">,
+): GpsRecord[] {
+    const records = withoutSpoofedRecords(candidate);
+    return candidate.hasStaleGps ? records.filter((record) => record.externalTrack) : records;
 }
 
 /** Repeated fixes across non-overlapping normal recordings cannot calibrate
