@@ -30,6 +30,12 @@ const LABELS: Record<Lang, { title: string; seoTitleGps: string; seoTitleVideo: 
         seoTitleVideo: "Плеер {vendor} — бесплатно в браузере",
         cta: "Открыть записи {vendor}",
     },
+    uk: {
+        title: "Плеєр записів {vendor}",
+        seoTitleGps: "Плеєр {vendor} — безкоштовно, GPS у браузері",
+        seoTitleVideo: "Плеєр {vendor} — безкоштовно у браузері",
+        cta: "Відкрити записи {vendor}",
+    },
     de: {
         title: "Player für {vendor}-Aufnahmen",
         seoTitleGps: "{vendor} Player — kostenlos, GPS im Browser",
@@ -109,6 +115,13 @@ const PAGES: EstablishedCamera[] = [
                 openTip:
                     "Открой карту целиком, включая логи GPSData*.txt у X800, A500S и A800. У A800 они лежат в папке .GPS, которую файловый менеджер может скрывать. Сохрани исходные имена передних, задних и салонных записей: при копировании одного видео маршрут может остаться на карте.",
             },
+            uk: {
+                lead: "Переглядай поїздки з 70mai A810, A800, A510, A500S, M500 і X800: відео, маршрут і швидкість. Відкрий початкову папку в браузері.",
+                compatibility:
+                    "GPS підтримується в перелічених записах, зокрема в старих Pro D02/D03. В A510 GPS зберігається в передньому записі: збережи його, щоб переглядати задній ракурс із картою.",
+                openTip:
+                    "Відкрий карту повністю, разом із логами GPSData*.txt у X800, A500S і A800. В A800 вони лежать у папці .GPS, яку файловий менеджер може приховувати. Збережи початкові назви передніх, задніх і салонних записів: якщо скопіювати лише одне відео, маршрут може залишитися на карті.",
+            },
             de: {
                 lead: "Sieh dir Fahrten von 70mai A810, A800, A510, A500S, M500 und X800 mit Video, Route und Tempo an. Öffne den Originalordner im Browser.",
                 compatibility:
@@ -187,6 +200,13 @@ const PAGES: EstablishedCamera[] = [
                 openTip:
                     "Открой исходную папку с MP4 или TS. Сохрани окончания F, R и I для ракурсов, а также парковочные файлы вроде _PF и _PR. Не переименовывай ролики с датами.",
             },
+            uk: {
+                lead: "Переглядай записи Viofo A119, A329 і T130 із маршрутом і швидкістю. Відкрий ракурси разом і збережи фрагмент у браузері.",
+                compatibility:
+                    "GPS підтримується в записах перелічених моделей, зокрема A119 V3 у TS. Для карти потрібні GPS-дані, збережені під час поїздки.",
+                openTip:
+                    "Відкрий початкову папку з MP4 або TS. Збережи закінчення F, R та I для ракурсів, а також паркувальні файли на кшталт _PF і _PR. Не перейменовуй ролики з датами.",
+            },
             de: {
                 lead: "Sieh Viofo-A119-, A329- und T130-Aufnahmen mit Route und Tempo an. Behalte die Kameraansichten zusammen und speichere einen Ausschnitt im Browser.",
                 compatibility:
@@ -264,6 +284,13 @@ const PAGES: EstablishedCamera[] = [
                 openTip:
                     "Открой папку BlackVue с исходными передними и задними роликами. Добавь соответствующие .gps и .3gf и сохрани их имена, чтобы плеер сопоставил данные с видео.",
             },
+            uk: {
+                lead: "Переглядай записи BlackVue DR900X Plus і DR550GW-2CH локально. Відкрий карту в браузері без акаунта Cloud, зберігши парні GPS-файли разом із відео.",
+                compatibility:
+                    "Маршрут і швидкість перевірено на файлах .gps DR550GW-2CH; дані руху зберігаються в .3gf. У прикладі DR900X Plus GPS вбудовано у відео, але супутникові координати не визначено: маршрут поки не перевірено на справжньому записі.",
+                openTip:
+                    "Відкрий папку BlackVue з початковими передніми й задніми роликами. Додай відповідні .gps і .3gf і збережи їхні назви, щоб плеєр зіставив дані з відео.",
+            },
             de: {
                 lead: "Sieh BlackVue-DR900X-Plus- und DR550GW-2CH-Aufnahmen lokal an. Öffne die Karte im Browser ohne Cloud-Konto und behalte passende GPS-Dateien bei den Videos.",
                 compatibility:
@@ -334,6 +361,13 @@ const PAGES: EstablishedCamera[] = [
                     "В примерах HERO7 и HERO8 есть GPS-данные, но нет спутниковых координат: реальный маршрут на них не проверен. Проверка HERO5, HERO6 и MAX не подтверждает все варианты моделей и более поздние поколения HERO.",
                 openTip:
                     "Открой исходные MP4 с карты GoPro и сохрани все пронумерованные части длинной записи. Изменённые или скачанные копии могут потерять GPS, даже если картинка выглядит так же.",
+            },
+            uk: {
+                lead: "Переглядай початкові MP4 GoPro й зберігай фрагменти локально в браузері. GPS-маршрут і швидкість перевірено на записах HERO5, HERO6 і MAX.",
+                compatibility:
+                    "У прикладах HERO7 і HERO8 є GPS-дані, але немає супутникових координат: справжній маршрут на них не перевірено. Перевірка HERO5, HERO6 і MAX не підтверджує всі варіанти моделей і пізніші покоління HERO.",
+                openTip:
+                    "Відкрий початкові MP4 з карти GoPro й збережи всі пронумеровані частини довгого запису. Змінені чи завантажені копії можуть утратити GPS, навіть якщо картинка виглядає так само.",
             },
             de: {
                 lead: "Sieh originale GoPro-MP4-Aufnahmen an und speichere Ausschnitte lokal im Browser. GPS-Route und Tempo wurden an HERO5-, HERO6- und MAX-Aufnahmen geprüft.",
@@ -484,6 +518,13 @@ const PAGES: EstablishedCamera[] = [
                 openTip:
                     "Открой исходную папку и сохрани окончания A, B или C в именах. Не переименовывай обычные, событийные и парковочные ролики, чтобы плеер сгруппировал поездку и ракурсы.",
             },
+            uk: {
+                lead: "Переглядай записи Vantrue N2X і S1 Pro Max із GPS-маршрутом і швидкістю з відео. Знайди потрібний момент і збережи його локально в браузері.",
+                compatibility:
+                    "GPS перевірено на записах N2X і S1 Pro Max. Інші моделі Vantrue можуть зберігати GPS інакше. Літери позначають ракурси, але їхнє положення, можливо, доведеться вибрати в плеєрі.",
+                openTip:
+                    "Відкрий початкову папку й збережи закінчення A, B чи C у назвах. Не перейменовуй звичайні, подієві й паркувальні ролики, щоб плеєр згрупував поїздку й ракурси.",
+            },
             de: {
                 lead: "Prüfe Aufnahmen von Vantrue N2X und S1 Pro Max mit GPS-Route und Tempo aus dem Video. Finde den passenden Moment und speichere ihn lokal im Browser.",
                 compatibility:
@@ -554,6 +595,13 @@ const PAGES: EstablishedCamera[] = [
                     "GPS проверен в записях F200 PRO и U3000 PRO. U3000 PRO записывает маршрут и в задний ролик. У заднего ролика F200 PRO собственного GPS нет: сохрани передний, даже если нужен только задний ракурс.",
                 openTip:
                     "Открой корневую папку карты памяти, чтобы загрузить записи со всех камер. Записи из салона могут быть в отдельной папке incabin_rec. Не переименовывай файлы: по именам everydashcam определяет камеру и режим записи.",
+            },
+            uk: {
+                lead: "Переглядай передні й задні записи Thinkware F200 PRO і U3000 PRO разом, із GPS-маршрутом з відео. В U3000 PRO поруч відтворюється й камера салону. Збережи потрібний фрагмент у браузері.",
+                compatibility:
+                    "GPS перевірено в записах F200 PRO і U3000 PRO. U3000 PRO записує маршрут і в задній ролик. Задній ролик F200 PRO не має власного GPS: збережи передній, навіть якщо потрібен лише задній ракурс.",
+                openTip:
+                    "Відкрий кореневу папку карти пам’яті, щоб завантажити записи з усіх камер. Записи із салону можуть бути в окремій папці incabin_rec. Не перейменовуй файли: за назвами everydashcam визначає камеру й режим запису.",
             },
             de: {
                 lead: "Sieh Front- und Heckaufnahmen der Thinkware F200 PRO und U3000 PRO zusammen an, mit der GPS-Route aus dem Video. Bei der U3000 PRO läuft die Innenraumkamera mit. Speichere Ausschnitte im Browser.",
