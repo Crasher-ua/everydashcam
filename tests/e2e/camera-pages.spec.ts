@@ -61,7 +61,7 @@ test("video-only camera page keeps GPS limitations visible", async ({ page }) =>
     await shot(page, "camera-hp-mobile");
 });
 
-for (const locale of ["en", "ru", "de", "es", "fr", "pl", "pt", "zh", "ja", "ko"]) {
+for (const locale of ["en", "ru", "uk", "de", "es", "fr", "pl", "pt", "zh", "ja", "ko"]) {
     test(`established camera guidance remains readable in ${locale}`, async ({ page }) => {
         await page.setViewportSize({ width: 390, height: 844 });
         await page.goto(`/${locale}/cameras/70mai/`);

@@ -7,6 +7,7 @@ const BASE_PORTABLE_FONTS = [
 const LOCALE_EXTRA_FONTS: Readonly<Record<string, readonly string[]>> = {
     pl: ["/fonts/inter-var-latin-ext.woff2", "/fonts/jetbrains-mono-var-latin-ext.woff2"],
     ru: ["/fonts/inter-var-cyrillic.woff2", "/fonts/jetbrains-mono-var-cyrillic.woff2"],
+    uk: ["/fonts/inter-var-cyrillic.woff2", "/fonts/jetbrains-mono-var-cyrillic.woff2"],
 };
 
 /** Returns the self-hosted font URLs required for a single-locale portable HTML bundle. */
